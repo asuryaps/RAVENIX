@@ -33,3 +33,4 @@ def test_export_report_json_and_csv(tmp_path: Path, monkeypatch) -> None:
     assert export_report("Demo", rows, "json").is_file()
     assert export_report("Demo", rows, "csv").is_file()
     assert export_report("Demo", rows, "txt").is_file()
+
