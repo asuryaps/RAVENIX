@@ -1,0 +1,15 @@
+{
+  "cve_id": "CVE-2021-44228",
+  "title": "Apache Log4j2 Remote Code Execution Vulnerability",
+  "description": "Apache Log4j2 2.0-beta9 through 2.15.0 JNDI features used in configuration, log messages, and parameters do not protect against attacker controlled LDAP and other JNDI related endpoints.",
+  "severity": "CRITICAL",
+  "cvss_v3_score": 10.0,
+  "published": "2021-12-10T10:15:00Z",
+  "affected_products": [
+    "org.apache.logging.log4j:log4j-core"
+  ],
+  "references": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2021-44228",
+    "https://logging.apache.org/log4j/2.x/security.html"
+  ]
+}
