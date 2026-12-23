@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+reports/*.txt
+reports/*.json
+reports/*.csv
+reports/*.pdf
+.env
+*.log
