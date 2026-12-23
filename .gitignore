@@ -10,3 +10,4 @@ reports/*.csv
 reports/*.pdf
 .env
 *.log
+ravenix.egg-info/
