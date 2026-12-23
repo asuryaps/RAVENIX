@@ -66,10 +66,12 @@ python ravenix.py
 
 ### Android (Termux)
 ```bash
-pkg update -y && pkg upgrade -y
-pkg install -y git python libffi openssl
+pkg update && pkg upgrade -y
+pkg install -y git python
 git clone https://github.com/asuryaps/RAVENIX
 cd RAVENIX
+python -m venv .venv
+source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 python ravenix.py
@@ -77,16 +79,36 @@ python ravenix.py
 
 ---
 
-## Optional Live APIs
+## Editable Install & CLI Usage
 
-- **Threat Intelligence** lookups require your own `VT_API_KEY` environment variable.
-- **CVE** lookups query the public NVD 2.0 API.
+Install RAVENIX in editable mode to run the `ravenix` CLI directly from anywhere in your environment:
+
+```bash
+pip install -e .
+ravenix
+```
+
+For automated OS dependency and environment setup on Linux/macOS, you can also run:
+
+```bash
+bash scripts/bootstrap.sh
+```
+
+---
+
+## Offline Usage
+
+RAVENIX operates completely offline after initial installation—no browser, web server, or remote API is required for core local diagnostics.
+
+---
 
 ## Testing
 
 ```bash
-pytest -v
+pytest -q
 ```
+
+---
 
 ## Authorized Use Only
 
